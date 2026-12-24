@@ -6,6 +6,7 @@
 #     (fewer admin-merge cycles; related libs that move in lockstep — e.g. tailwindcss + @tailwindcss/cli — land together)
 #   - major bumps stay ungrouped so each one gets its own review-and-test pass
 
+# paused while the app is retired (hurrahweb/Hurrah#104): restore the limits (5, shared 3) on a restart
 version: 2
 updates:
     # NuGet for the API project
@@ -14,7 +15,7 @@ updates:
       schedule:
           interval: "weekly"
           day: "monday"
-      open-pull-requests-limit: 5
+      open-pull-requests-limit: 0
       reviewers:
           - "mkerchenski"
       labels:
@@ -43,7 +44,7 @@ updates:
       schedule:
           interval: "weekly"
           day: "monday"
-      open-pull-requests-limit: 5
+      open-pull-requests-limit: 0
       reviewers:
           - "mkerchenski"
       labels:
@@ -63,7 +64,7 @@ updates:
       schedule:
           interval: "weekly"
           day: "monday"
-      open-pull-requests-limit: 3
+      open-pull-requests-limit: 0
       reviewers:
           - "mkerchenski"
       labels:
@@ -82,7 +83,7 @@ updates:
       schedule:
           interval: "weekly"
           day: "monday"
-      open-pull-requests-limit: 5
+      open-pull-requests-limit: 0
       reviewers:
           - "mkerchenski"
       labels:
@@ -102,6 +103,7 @@ updates:
       schedule:
           interval: "weekly"
           day: "monday"
+      open-pull-requests-limit: 0
       reviewers:
           - "mkerchenski"
       labels:
